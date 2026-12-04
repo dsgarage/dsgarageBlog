@@ -40,6 +40,6 @@
 
 ## UniMCP4CC 誘導
 
-- すべての記事末尾に UniMCP4CC への誘導を含める
+- 記事に UniMCP4CC の誘導・告知を入れない(2026-12-04 ユーザー指示「今後も不要」)。製品に触れる場合の表記だけ下に従う
 - 正式名称: UniMCP4CC（CC2UniMCP, UniMCP2CC は不可）
 - GitHub: dsgarage/UniMCP4CC
