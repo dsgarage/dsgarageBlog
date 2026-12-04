@@ -18,7 +18,7 @@ Unity 7 のアルファで、Unity の C# がついに .NET 10 と C# 14 で動�
 
 手元の Windows で測ってみたら、6000.3 と同じコードを 1 行も書き換えずに、最大 18 倍も速くなったんです(ボックス化の処理で、26.2 → 1.48 ns/要素)。測った 8 つの処理は、すべて 1.3 倍以上速くなり、遅くなった処理はありませんでした。正直、ここまで差が出るとは思っていませんでした。
 
-![同じ従来のコードを 6000.3 Mono と 7000 CoreCLR で動かしたところ](https://raw.githubusercontent.com/dsgarage/dsgarageBlog/main/TechBlog/images/unity7_wave_mono_vs_coreclr.gif)
+![同じ従来のコードを 6000.3 Mono と 7000 CoreCLR で動かしたところ](https://raw.githubusercontent.com/dsgarage/dsgarageBlog/main/TechBlog/images/unity7_wave_mono_vs_coreclr.gif?v=2)
 
 *左が 6000.3 Mono、右が 7000 CoreCLR です。どちらも同じ従来のコードで、9 万頂点の Mesh を毎フレーム書き換えています(常駐データ 300MB)。左はインクリメンタル GC を切った設定です。左右は別々の走行を並べたもので、同時刻ではありません。*
 
