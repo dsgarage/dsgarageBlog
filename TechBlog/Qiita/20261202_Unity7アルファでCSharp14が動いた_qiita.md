@@ -715,18 +715,6 @@ a23 の既知問題には、CoreCLR での Player 終了時のクラッシュと
 
 ---
 
-:::note info
-**Unity開発者の方へ**
-
-Claude CodeのようなAIエージェントは強力ですが、Unity Editorを直接操作することはできません。
-この溝を埋めるのが **UniMCP4CC**（Unity MCP Server for Claude Code）です。Unity 7 アルファ上での動作確認は、この記事の時点では未実施です。
-
-- GitHub: [dsgarage/UniMCP4CC](https://github.com/dsgarage/UniMCP4CC)
-- ライセンス: MIT
-:::
-
----
-
 ## 参考リンク
 
 ### 公式(一次情報)
